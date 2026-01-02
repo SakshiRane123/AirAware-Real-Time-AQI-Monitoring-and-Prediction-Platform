@@ -1,0 +1,33 @@
+/* src/styles/variables.css */
+:root {
+  /* Colors */
+  --primary-color: #1976d2;
+  --primary-dark: #0d47a1;
+  --primary-light: #e3f2fd;
+  --secondary-color: #dc004e;
+  --success-color: #4caf50;
+  --warning-color: #ff9800;
+  --error-color: #f44336;
+  
+  /* AQI Colors */
+  --aqi-good: #00E400;
+  --aqi-moderate: #FFFF00;
+  --aqi-unhealthy-sensitive: #FF7E00;
+  --aqi-unhealthy: #FF0000;
+  --aqi-very-unhealthy: #99004C;
+  --aqi-hazardous: #7E0023;
+  
+  /* Layout */
+  --max-width: 1200px;
+  --border-radius: 8px;
+  --box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s ease;
+}
+
+/* Utility Classes */
+.aqi-good-bg { background-color: var(--aqi-good) !important; color: white !important; }
+.aqi-moderate-bg { background-color: var(--aqi-moderate) !important; color: black !important; }
+.aqi-unhealthy-sensitive-bg { background-color: var(--aqi-unhealthy-sensitive) !important; color: white !important; }
+.aqi-unhealthy-bg { background-color: var(--aqi-unhealthy) !important; color: white !important; }
+.aqi-very-unhealthy-bg { background-color: var(--aqi-very-unhealthy) !important; color: white !important; }
+.aqi-hazardous-bg { background-color: var(--aqi-hazardous) !important; color: white !important; }
